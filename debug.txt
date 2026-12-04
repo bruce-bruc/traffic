@@ -1,6 +1,5 @@
-== Fri Dec  4 18:00:04 KST 2026 ==
-topis http=200 time=1.750361s
-<RESULT><CODE>ERROR-500</CODE><MESSAGE><![CDATA[서버 오류입니다.
-지속적으로 발생시 열린 데이터 광장으로 문의(Q&A) 바랍니다.(HTTP operation failed invoking http://openapi.seoul.go.kr:8088/TOPIS_KEY/xml/TrafficInfo/1/5/1220003800 with statusCode: 503)
-relay http=200 time=0.859898s
+== Fri Dec  4 18:05:27 KST 2026 ==
+topis http=200 time=0.418865s
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><TrafficInfo><list_total_count>1</list_total_count><RESULT><CODE>INFO-000</CODE><MESSAGE>정상 처리되었습니다</MESSAGE></RESULT><row><link_id>1220003800</link_id><prcs_spd>17</prcs_spd><prcs_trv_time>635</prcs_trv_time></row></TrafficInf
+relay http=200 time=0.712857s
 <html><body><script type="text/javascript" src="/cupid.js" ></script><script>function toNumbers(d){var e=[];d.replace(/(..)/g,function(d){e.push(parseInt(d,16))});return e}function toHex(){for(var d=[],d=1==arguments.length&&arguments[0].constructor==Array?arguments[0]:arguments,e="",f=0;f<d.length;
