@@ -1,5 +1,5 @@
-== Tue Dec 22 06:25:59 KST 2026 ==
-topis http=200 time=0.430042s
-<?xml version="1.0" encoding="UTF-8" standalone="yes"?><TrafficInfo><list_total_count>1</list_total_count><RESULT><CODE>INFO-000</CODE><MESSAGE>정상 처리되었습니다</MESSAGE></RESULT><row><link_id>1220003800</link_id><prcs_spd>56</prcs_spd><prcs_trv_time>193</prcs_trv_time></row></TrafficInf
-relay http=200 time=0.746852s
+== Tue Dec 22 06:31:14 KST 2026 ==
+topis http=200 time=0.429594s
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><TrafficInfo><list_total_count>1</list_total_count><RESULT><CODE>INFO-000</CODE><MESSAGE>정상 처리되었습니다</MESSAGE></RESULT><row><link_id>1220003800</link_id><prcs_spd>48</prcs_spd><prcs_trv_time>225</prcs_trv_time></row></TrafficInf
+relay http=200 time=1.122695s
 <html><body><script type="text/javascript" src="/cupid.js" ></script><script>function toNumbers(d){var e=[];d.replace(/(..)/g,function(d){e.push(parseInt(d,16))});return e}function toHex(){for(var d=[],d=1==arguments.length&&arguments[0].constructor==Array?arguments[0]:arguments,e="",f=0;f<d.length;
