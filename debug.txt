@@ -1,5 +1,6 @@
-== Tue Dec 22 17:26:07 KST 2026 ==
-topis http=200 time=0.355367s
+== Tue Dec 22 17:33:13 KST 2026 ==
+topis http=000 time=20.002014s
+curl failed: 28
 
-relay http=200 time=0.935491s
+relay http=200 time=0.590984s
 <html><body><script type="text/javascript" src="/cupid.js" ></script><script>function toNumbers(d){var e=[];d.replace(/(..)/g,function(d){e.push(parseInt(d,16))});return e}function toHex(){for(var d=[],d=1==arguments.length&&arguments[0].constructor==Array?arguments[0]:arguments,e="",f=0;f<d.length;
