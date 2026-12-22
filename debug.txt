@@ -1,7 +1,7 @@
-== Tue Dec 22 16:32:54 KST 2026 ==
-topis http=000 time=20.001320s
+== Tue Dec 22 16:40:17 KST 2026 ==
+topis http=000 time=20.001457s
 curl failed: 28
 head: cannot open '/tmp/topis.xml' for reading: No such file or directory
 
-relay http=200 time=0.948313s
+relay http=200 time=0.811907s
 <html><body><script type="text/javascript" src="/cupid.js" ></script><script>function toNumbers(d){var e=[];d.replace(/(..)/g,function(d){e.push(parseInt(d,16))});return e}function toHex(){for(var d=[],d=1==arguments.length&&arguments[0].constructor==Array?arguments[0]:arguments,e="",f=0;f<d.length;
